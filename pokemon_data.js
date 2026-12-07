@@ -334,14 +334,26 @@ const pokemonData = {
     },
     "Growlithe":{
        "id":58,
-       "specialty":"Skill",
+       "specialty":"SkillPower",
        "tierlist":0.2,
+       "XPHard":false
+    },
+    "Hisuian Growlithe":{
+       "id":"58-hisuiangrowlithe",
+       "specialty":"SkillPower",
+       "tierlist":0.4,
        "XPHard":false
     },
     "Arcanine":{
        "id":59,
-       "specialty":"Skill",
+       "specialty":"SkillPower",
        "tierlist":0.2,
+       "XPHard":false
+    },
+    "Hisuian Arcanine":{
+       "id":"59-hisuianarcanine",
+       "specialty":"SkillPower",
+       "tierlist":0.4,
        "XPHard":false
     },
     "Bellsprout":{

@@ -1,6 +1,6 @@
 
 class PokemonRater {
-    static SUBSKILL_UNLOCK_WEIGHTS = [1, 1, 0.95, 0.7, 0.3]; // lvl 10, 25, 50, 70, 80
+    static SUBSKILL_UNLOCK_WEIGHTS = [1, 1, 0.95, 0.65, 0.2]; // lvl 10, 25, 50, 70, 80
 
     // Ingredient species
     // ex. ["Bulbasaur", "Ivysaur"]
