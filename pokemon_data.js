@@ -1589,6 +1589,12 @@ const pokemonData = {
        "tierlist":0.0,
        "XPHard":false
     },
+    "Riolu - Holiday":{
+       "id":"447-holiday",
+       "specialty":"Skill",
+       "tierlist":0.0,
+       "XPHard":false
+    },
     "Lucario":{
        "id":448,
        "specialty":"Skill",
@@ -2043,6 +2049,18 @@ const pokemonData = {
       "id":"849-toxtricitylowkeyform",
       "specialty":"Skill",
       "tierlist":0.2,
+      "XPHard":false
+    },
+    "Snom":{
+      "id":872,
+      "specialty":"Skill",
+      "tierlist":1.0,
+      "XPHard":false
+    },
+    "Frosmoth":{
+      "id":873,
+      "specialty":"Skill",
+      "tierlist":1.0,
       "XPHard":false
     },
     "Sprigatito":{
